@@ -35,16 +35,15 @@ Physics are **not** required, but if you do include them, make sure:
   	* This applies to stuff like messing up the EOF bits.
 
 ## Preferred Naming Convention
-These help keep consistency in the repo and allow RBEnhanced to avoid applying gender-specific deformations when switching characters.
 * `BandCharDesc` file (located in `_ark/char/custom_prefabs`)
 	* prefab_`[SOURCE]`_`[CHARACTER_NAME]`
 	* **Example**: `prefab_fn_fennix`
 
 * `earrings` file (located in `_ark/char/main/earrings/[gender]/gen`)
-	* prefab_`[SOURCE]`\_`[CHARACTER_NAME]`.milo_`[PLATFORM]`
+	* `[SOURCE]`\_`[CHARACTER_NAME]`.milo_`[PLATFORM]`
 	* **Example**:
-		* `prefab_fn_fennix.milo_ps3`
-		* `prefab_fn_fennix.milo_xbox`
+		* `fn_fennix.milo_ps3`
+		* `fn_fennix.milo_xbox`
 
 * Portrait file (located in `_ark/char/prefab/images/gen`)
 	* prefab_`[SOURCE]`\_`[CHARACTER_NAME]`\_keep.bmp\_`[PLATFORM]`
