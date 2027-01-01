@@ -70,3 +70,9 @@ When naming your files, name them like below to help keep things organized when 
 * **DO NOT** submit untested changes in your pull request! This wastes volunteers' time.
 * **DO** try to communicate with others if you have issues or suggestions, whether it's through here or through the [[MiloHax Discord]](https://discord.gg/milohax).
 * We recommend still uploading your files to [[GameBanana]](https://gamebanana.com/mods/games/18558) for visibility.
+
+## LLM/AI Policy
+Since this repository is a submodule for the [main Rock Band 3 Deluxe repository](https://github.com/hmxmilohax/rock-band-3-deluxe), the same LLM/AI policy applies. In addition to this:
+* **DO NOT** submit "AI driven" models, ports, or any other such thing to this repository.
+* **DO NOT** submit a change to help promote or adapt this repository for agentic AI driven tools/software.
+Any violation of these guidelines will result in a ban from any future contributions.
